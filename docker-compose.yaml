@@ -3,11 +3,9 @@ version: '3.8'
 services:
   app:
     build:
-      # labels:
-      #   - com.host.description=label
       context: .
       dockerfile: Dockerfile
-    image: sect
+    image: ghcr.io/gitrgoliveira/se-tool/sect:latest
     container_name: sect
     volumes:
       - ./output_ai_files:/app/output_ai_files
